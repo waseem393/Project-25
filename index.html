@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Mission Control Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <h2>🚀 Mission Control</h2>
+    <div id="projectList"></div>
+    <button onclick="addProject()">+ New Mission</button>
+  </aside>
+
+  <main class="main">
+
+    <header>
+      <div>
+        <h1 id="projectTitle">Select Mission</h1>
+        <div class="energy-ring">
+          <div class="ring-fill" id="energyFill"></div>
+          <span id="energyText">0%</span>
+        </div>
+      </div>
+      <button onclick="addTask()">+ Add Task</button>
+    </header>
+
+    <section class="pipeline">
+      <div class="stage" data-status="backlog">
+        <h3>Backlog</h3>
+        <div class="task-container" id="backlog"></div>
+      </div>
+
+      <div class="stage" data-status="active">
+        <h3>Active</h3>
+        <div class="task-container" id="active"></div>
+      </div>
+
+      <div class="stage" data-status="testing">
+        <h3>Testing</h3>
+        <div class="task-container" id="testing"></div>
+      </div>
+
+      <div class="stage" data-status="completed">
+        <h3>Completed</h3>
+        <div class="task-container" id="completed"></div>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
